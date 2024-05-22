@@ -1,0 +1,29 @@
+﻿<UserControl x:Class="SDIAppModel2.View.UCNavigationBar"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:vm="clr-namespace:SDIAppModel2.ViewModel"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+	<UserControl.Resources>
+		<Style TargetType="Button">
+			<Setter Property="Width" Value="120" />
+			<Setter Property="Height" Value="30" />
+			<Setter Property="Margin" Value="5,0" />
+			<Setter Property="FontSize" Value="16" />
+		</Style>
+		<vm:WizardStepConverter x:Key="WizardStepConv"/>
+	</UserControl.Resources>
+
+	<!--<StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Height="50">-->
+	<DockPanel Height="50">
+		<Button Command="{Binding CmdPrevious}">❮ Précédent</Button>
+		<Button Command="{Binding CmdNext}">Suivant ❯</Button>
+		<Button Command="{Binding CmdCancel}" HorizontalAlignment="Right">
+			<Button.Content>
+				<Binding Path="IsLastStep" Converter="{StaticResource WizardStepConv}" FallbackValue="✗ Annuler"/>
+			</Button.Content>
+		</Button>
+	</DockPanel>
+</UserControl>

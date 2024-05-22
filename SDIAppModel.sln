@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31912.275
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SDIAppModel", "SDIAppModel\SDIAppModel.csproj", "{9BA0519E-CBBD-445E-ADD5-21C5453C6594}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Éléments de solution", "Éléments de solution", "{88F0F729-1CD8-4B80-954D-469306A5DE19}"
+	ProjectSection(SolutionItems) = preProject
+		readme.md = readme.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9BA0519E-CBBD-445E-ADD5-21C5453C6594}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BA0519E-CBBD-445E-ADD5-21C5453C6594}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BA0519E-CBBD-445E-ADD5-21C5453C6594}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BA0519E-CBBD-445E-ADD5-21C5453C6594}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3608BA3D-23C9-4235-80BB-F43D3A823C66}
+	EndGlobalSection
+EndGlobal
